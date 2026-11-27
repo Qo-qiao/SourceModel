@@ -12,9 +12,9 @@
 本软件无需登录，不涉及个人隐私
 
 ## 界面展示
-!(./image/tu1.jpg)
-!(./image/tu2.jpg)
-!(./image/tu3.jpg)
+![展示1](./image/tu1.jpg)
+![展示2](./image/tu2.jpg)
+![展示3](./image/tu3.jpg)
 
 ## 支持赞助
 <details>
