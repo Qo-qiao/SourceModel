@@ -5,6 +5,8 @@
 ![License](https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square)
 </div>
 
+**[📃English](./README_en.md)**
+
 ## 项目概述
 这是一款集成modelscope和huggingface模型站的安卓端程序，方便AI用户便捷查看和收藏模型
 
@@ -12,6 +14,8 @@
 本软件无需登录，不涉及个人隐私
 
 ## 更新日志
+### v1.4.0
+* 添加英文选项
 
 ### v1.3.9
 * 修复浅色背景发黄问题
@@ -44,6 +48,9 @@
 <img width="400" height="500" alt="微信" src="./image/weixin.png" />
 <img width="400" height="500" alt="支付宝" src="./image/zhifubao.jpg" />
 </details>
+
+## 声明
+本软件仅用于学习交流，不涉及商业用途。希望大家还是要多多支持官方正版，此软件仅用作为个人开发学习。
 
 ## 致谢
 * [modelscope](https://www.modelscope.cn/）
