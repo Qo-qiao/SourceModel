@@ -1,0 +1,38 @@
+name: cgh_app
+description: Source Model - 多源模型库浏览客户端（零服务端，全部直连官方 API）
+publish_to: 'none'
+version: 1.4.3+18
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_riverpod: ^2.6.1
+  dio: ^5.7.0
+  cached_network_image: ^3.4.1
+  flutter_staggered_grid_view: ^0.7.0
+  photo_view: ^0.15.0
+  flutter_markdown: ^0.7.4+3
+  share_plus: ^10.1.0
+  url_launcher: ^6.3.0
+  shared_preferences: ^2.3.3
+  path_provider: ^2.1.4
+
+# 锁定 lifecycle 版本：新版 AAR 元数据要求 compileSdk 36，与现有编译配置冲突
+dependency_overrides:
+  # 新版 android 插件改用 jni（需 NDK，中文用户名路径下 ninja 编译崩溃），
+  # 锁回纯 Platform Channel 实现
+  path_provider_android: 2.2.10
+  shared_preferences_android: 2.4.10
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true

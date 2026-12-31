@@ -2,7 +2,7 @@
   <h1 style="display:inline-block; vertical-align:middle;">SourceModel</h1>
   
 ![Stars](https://img.shields.io/github/stars/Qo-qiao/SourceModel?style=flat-square&logo=github)
-![License](https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square)
+[![License: MITNC-1.1](https://img.shields.io/badge/license-MITNC--1.1-blue?style=flat-square)](./LICENSE)
 </div>
 
 **[📃English](./README_en.md)**
@@ -14,6 +14,10 @@
 本软件无需登录，不涉及个人隐私
 
 ## 更新日志
+### v1.4.3
+* 左右边界添加了二次滑动返回桌面，防止误触退出
+* 模型介绍页添加了复制功能
+
 ### v1.4.0
 * 添加英文选项
 
@@ -51,6 +55,9 @@
 
 ## 声明
 本软件仅用于学习交流，不涉及商业用途。希望大家还是要多多支持官方正版，此软件仅用作为个人开发学习。
+
+## 许可证
+本项目采用 **MIT + No Capture License (MITNC-1.1)**（SPDX-License-Identifier: `LicenseRef-MITNC-1.1`），属于 Source-Available 许可证（非 OSI 开源许可证），版权所有 © 2026 Qo-qiao。完整条款及「禁止捕获」排除条件请参阅 [LICENSE](./LICENSE)。
 
 ## 致谢
 * [modelscope](https://www.modelscope.cn/）

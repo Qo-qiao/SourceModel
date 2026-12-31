@@ -2,7 +2,7 @@
   <h1 style="display:inline-block; vertical-align:middle;">SourceModel</h1>
   
 ![Stars](https://img.shields.io/github/stars/Qo-qiao/SourceModel?style=flat-square&logo=github)
-![License](https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square)
+[![License: MITNC-1.1](https://img.shields.io/badge/license-MITNC--1.1-blue?style=flat-square)](./LICENSE)
 </div>
 
 **[📃中文](./README.md)**
@@ -14,6 +14,10 @@ This is an Android application that integrates the ModelScope and Hugging Face m
 This software requires no login and does not collect any personal privacy information.
 
 ## Changelog
+### v1.4.3
+* Added double-swipe-to-exit gesture on the left/right screen edges to prevent accidental exits
+* Added copy support on the model introduction page
+
 ### v1.4.0
 * Added English language option
 
@@ -51,6 +55,9 @@ This software requires no login and does not collect any personal privacy inform
 
 ## Disclaimer
 This software is intended for learning and exchange purposes only and is not for commercial use. Please continue to support the official/paid versions. This software is solely a personal development and learning project.
+
+## License
+This project is licensed under the **MIT + No Capture License (MITNC-1.1)** (SPDX-License-Identifier: `LicenseRef-MITNC-1.1`), a Source-Available license (not an OSI open-source license). Copyright (c) 2026 Qo-qiao. See [LICENSE](./LICENSE) for the full terms, including the No Capture exclusion.
 
 ## Acknowledgments
 * [modelscope](https://www.modelscope.cn/)
